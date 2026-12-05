@@ -1,18 +1,18 @@
-# Next local odentico ao Main remoto
+# Next local identico ao Main remoto
 # com perda do histórico:
-# git checkout next
-# git reset --hard main
-# git push origin next --force
-#
-# para preservar histórico dos commits em next:
+git checkout next
+git reset --hard main
+git push origin next --force
 
-# Após mergear o PR no GitHub:
-# git checkout main
-# git pull origin main
-# git checkout next
-# git rebase main
-# git push origin next --force
-#
+# Para preservar histórico dos commits em next:
+
+# Após merge do PR no GitHub:
+git checkout main
+git pull origin main
+git checkout next
+git rebase main
+git push origin next --force
+
 # Automação colocar em .gitcofig:
 
 git config --global alias.sync-next '!git checkout next && git reset --hard main && git push origin next --force'
