@@ -1,0 +1,27 @@
+Notação:
+
+fix: corrige alinhamento do arquivo YAML
+feat: adiciona validação de senha
+docs: atualiza documentação da API
+refactor: reorganiza estrutura do projeto
+test: adiciona testes para autenticação
+chore: atualiza dependências
+style: ajusta formatação do arquivo YAML
+
+USO:
+
+feat	 Nova funcionalidade
+fix	     Correção de bug
+docs	 Alterações de documentação
+style	 Formatação, identação, sem mudança de lógica
+refactor Refatoração sem alterar comportamento
+test	 Inclusão/alteração de testes
+chore	 Tarefas de manutenção
+build	 Mudanças de build/dependências
+ci	     Pipeline e CI/CD
+
+BREAKING CHANGE:
+
+fix	1.0.0 → 1.0.1
+feat	1.0.0 → 1.1.0
+feat! ou BREAKING CHANGE	1.0.0 → 2.0.0
