@@ -1,3 +1,4 @@
+-*-*-*-*-*-*-*-*-*-*-*-*-*-
 Since Apache is one of those packages people like to compile
 themselves while others prefer the bureaucrat's dream Debian, it is
 impossible to give guidelines which will work for everyone. Just send
@@ -271,3 +272,4 @@ Authors
   Johannes Schindelin <Johannes.Schindelin@gmx.de>
   Rutger Nijlunsing <git@wingding.demon.nl>
   Matthieu Moy <Matthieu.Moy@imag.fr>
+--------------------
