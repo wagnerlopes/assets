@@ -7,12 +7,13 @@
  */ 
 public class EnumToString { 
 
-  private enum Weekdays { 
-    MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY; 
-  } 
-
-  private enum ColdDrink { 
-    PEPSI("Pepsi"), COKE("Coca Cola"), SPRITE("Sprite"); 
+  private enum ColdDrink {
+    
+    PEPSI("Pepsi"),
+    
+    COKE("Coca Cola"),
+    
+    SPRITE("Sprite"); 
 
     private String brandname; 
 
